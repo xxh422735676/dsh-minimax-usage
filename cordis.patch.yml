@@ -1,0 +1,13 @@
+# Bundle patch for the MiniMax balance plugin.
+# The Host row polls the configured endpoint and serves a cached snapshot; the
+# browser half reads that snapshot and renders the pill in the composer dock.
+# The Settings page edits provider, endpoint, interval, and the stored API key.
+- insert:
+    - id: minimax-usage
+      name: 'dsh-minimax-usage'
+      config:
+        provider: minimax-cn
+        endpoint: ''
+        apiKeyEnv: MINIMAX_CN_API_KEY
+        intervalMs: 60000
+        timeoutMs: 15000

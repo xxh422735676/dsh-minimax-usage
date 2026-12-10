@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="MiniMax balance gauge">
+  <defs>
+    <linearGradient id="mmgauge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d8fd4"/>
+      <stop offset="1" stop-color="#2f5f9e"/>
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="27" fill="url(#mmgauge)"/>
+  <path d="M13 39a21 21 0 0 1 38 0z" fill="#f4f8fc" opacity="0.92"/>
+  <circle cx="32" cy="39" r="3.6" fill="#1d3f68"/>
+  <path d="M32 39 L43 25" stroke="#1d3f68" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="27" fill="none" stroke="#16324f" stroke-width="2" opacity="0.35"/>
+</svg>

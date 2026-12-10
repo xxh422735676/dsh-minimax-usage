@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MiniMax 余额",
+    "description": "在输入框下方显示 MiniMax Token Plan 余额，并在设置里提供供应商、查询地址、查询间隔和 API 密钥设置。",
+    "detail": "docs/DETAIL.md"
+  }
+}

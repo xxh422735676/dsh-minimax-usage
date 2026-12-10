@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "MiniMax balance",
+    "description": "Shows the MiniMax Token Plan balance in the composer dock and adds a Settings page for the provider, query address, interval, and API key.",
+    "detail": "docs/DETAIL.md"
+  }
+}
